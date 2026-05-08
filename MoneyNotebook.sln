@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyNotebookWeb", "MoneyNotebookWeb\MoneyNotebookWeb.csproj", "{CC82DEF8-9742-4076-B8B4-AEE2C70F1602}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC82DEF8-9742-4076-B8B4-AEE2C70F1602}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC82DEF8-9742-4076-B8B4-AEE2C70F1602}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC82DEF8-9742-4076-B8B4-AEE2C70F1602}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC82DEF8-9742-4076-B8B4-AEE2C70F1602}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DF8FFF6F-D65C-4244-83AB-CBB7880F5013}
+	EndGlobalSection
+EndGlobal
